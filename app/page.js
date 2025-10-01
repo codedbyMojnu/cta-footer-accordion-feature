@@ -1,11 +1,16 @@
-import CTASection from "@/components/faq-section/CTASection";
-import FaqSection from "../components/faq-section/FaqSection";
+// app/page.js
 
-export default function FaqSectionPage() {
+import CtaSection from "@/components/CtaSection";
+import FaqSection from "@/components/FaqSection";
+import Footer from "@/components/FooterSection";
+
+
+export default function HomePage() {
   return (
-    <main className="w-full bg-white">
+    <main>
       <FaqSection />
-      <CTASection />
+      <CtaSection />
+      <Footer />
     </main>
   );
 }

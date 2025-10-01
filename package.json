@@ -1,7 +1,20 @@
 {
-  "name": "faq-cta",
-  "version": "0.1.0",
+  "name": "faq-cta-landing-page",
+  "version": "1.0.0",
   "private": true,
+  "description": "A professional landing page with FAQ section and call-to-action for plumbing services, built with Next.js 15, React 19, and Tailwind CSS.",
+  "keywords": [
+    "nextjs",
+    "react",
+    "tailwindcss",
+    "faq",
+    "landing-page",
+    "plumbing-services",
+    "cta",
+    "accordion"
+  ],
+  "author": "Md. Mojnu Miah <thisismojnu@gmail.com>",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
@@ -9,15 +22,16 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "geist": "^1.5.1",
+    "next": "15.5.4",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.4"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "15.5.4",
-    "@eslint/eslintrc": "^3"
+    "tailwindcss": "^4"
   }
 }

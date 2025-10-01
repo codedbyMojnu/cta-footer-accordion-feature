@@ -1,66 +1,60 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-
-  /* Figma design tokens */
-  --color-primary: #0e4bff;
+  /* Colors */
+  --color-primary: #0052ff;
   --color-heading: #1e214d;
-  --color-text: #475569;
+  --color-text: #4b5563; /* Adjusted for better match */
   --color-muted: #6b7280;
-  --color-border: #e5e7eb;
+  --color-border: #d1d5db; /* Adjusted for better match */
+  --color-background: #ffffff;
+  --color-foreground: #111827;
 
-  --radius-md: 16px;
+  /* Typography */
+  --fs-h1: 40px;
+  --fs-h2: 32px;
+  --fs-body: 16px;
+  --fs-small: 14px;
+
+  /* Spacing */
+  --space-section-y: 96px;
+
+  /* Radius */
+  --radius-md: 12px;
   --radius-lg: 24px;
-  --radius-xl: 28px;
-
-  /* Typography tokens (responsive via media) */
-  --fs-h2: 28px;
-  --fs-body: 15px;
-  --ls-eyebrow: 0.16em;
-
-  /* Layout tokens */
-  --container-max: 920px;
-  --container-gutter: 24px;
-  --space-section-y: 64px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+/* Tablet Adjustments */
+@media (max-width: 1024px) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-/* Responsive token adjustments */
-@media (min-width: 768px) {
-  :root {
-    --fs-h2: 36px;
-    --fs-body: 16px;
-    --container-gutter: 48px;
+    --fs-h1: 36px;
+    --fs-h2: 28px;
     --space-section-y: 80px;
-    --radius-lg: 28px;
   }
 }
 
-@media (min-width: 1024px) {
+/* Mobile Adjustments */
+@media (max-width: 767px) {
   :root {
-    --fs-h2: 40px;
-    --container-gutter: 80px;
-    --space-section-y: 96px;
+    --fs-h1: 30px;
+    --fs-h2: 24px;
+    --fs-body: 15px;
+    --space-section-y: 64px;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-geist-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-heading);
+  font-weight: 700;
 }
