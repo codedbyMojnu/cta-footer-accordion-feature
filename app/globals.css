@@ -3,6 +3,27 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Figma design tokens */
+  --color-primary: #0e4bff;
+  --color-heading: #1e214d;
+  --color-text: #475569;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+
+  /* Typography tokens (responsive via media) */
+  --fs-h2: 28px;
+  --fs-body: 15px;
+  --ls-eyebrow: 0.16em;
+
+  /* Layout tokens */
+  --container-max: 920px;
+  --container-gutter: 24px;
+  --space-section-y: 64px;
 }
 
 @theme inline {
@@ -16,6 +37,25 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+  }
+}
+
+/* Responsive token adjustments */
+@media (min-width: 768px) {
+  :root {
+    --fs-h2: 36px;
+    --fs-body: 16px;
+    --container-gutter: 48px;
+    --space-section-y: 80px;
+    --radius-lg: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --fs-h2: 40px;
+    --container-gutter: 80px;
+    --space-section-y: 96px;
   }
 }
 
